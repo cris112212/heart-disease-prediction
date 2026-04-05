@@ -1,0 +1,39 @@
+# R / RStudio
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Session files
+.httr-oauth
+*.knit.md
+*.utf8.md
+
+# R package build artifacts
+*.tar.gz
+*.Rcheck/
+
+# Output
+Rplots.pdf
+
+# Data (keep the generator, ignore large CSVs)
+data/*.csv
+!data/generate_synthetic_data.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
